@@ -97,6 +97,7 @@ Our general policy is that software that you developed is yours and may be taken
 
 1. we can keep a snapshot of its state (and license) by the time you leave 
 2. you commit yourself to maintaining your software in the future 
+3. its transfer is not limited by regulations of the MedUni Graz
 
 ### Large language models and generative AI
 
