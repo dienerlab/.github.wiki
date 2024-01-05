@@ -93,7 +93,10 @@ I encourage people to write blog posts and popular science articles to highlight
 
 If you embark on a project of your own design when in the lab and want to extend in this direction for your own academic career, please bring this up with me in the early stages so that we can plan accordingly. I will be as flexible as possible to ensure your onging success. 
 
-Our general policy is that software that you developed is yours as long as we can keep a snapshot of its state (and license) by the time you leave as long as you commit yourself to maintaining your software in the future. 
+Our general policy is that software that you developed is yours and may be taken with you to a new lab as long as the following conditions are met: 
+
+1. we can keep a snapshot of its state (and license) by the time you leave 
+2. you commit yourself to maintaining your software in the future 
 
 ### Large language models and generative AI
 
