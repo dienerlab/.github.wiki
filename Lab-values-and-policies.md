@@ -60,6 +60,8 @@ Senior graduate students and postdocs play an important role in the education of
 
 More formal mentorship experiences can also be arranged. Undergraduate or high school students often may out asking for formal internships with our group. You are welcome to mentor an intern (depending on your workload) and design projects for them. Internships can take many forms. The only requirement is that they must present their projects at least once at lab meeting.
 
+The **main communication platform for the lab is our Slack** followed by E-mail as a backup. Please be responsive there within the core working hours. Everybody is allowed to post messages outside of working hours but no expectations should be made to have those answered immediately. 
+
 ### Working with collaborators
 
 Please let me know before you reach out to a potential collaborator and CC me on key emails. When contacting collaborators, you are representing the lab, so please be courteous and professional. 
