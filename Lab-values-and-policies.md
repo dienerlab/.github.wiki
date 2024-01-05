@@ -105,4 +105,4 @@ This is an ongoing discussion and I have not made up my mind on this. For now in
 
 ___
 
-*Special thanks to Sean Gibbons and Tami Lieberman for providing me with their lab orientation document, which for the basis for this document.*
+*This document is adapted from documents in the lab of Sean Gibbons to which I am very grateful for guidance.*
