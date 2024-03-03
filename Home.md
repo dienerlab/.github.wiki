@@ -1,1 +1,3 @@
-Welcome to the dienerlab wiki!
+[[assets/hero.png]]
+
+## Welcome to the lab wiki!
