@@ -1,20 +1,26 @@
 # Menu 🦠+💻=💕
 
 ## :scroll: Lab Guide
-- [Lab values & policies](https://github.com/dienerlab/dienerlab/wiki/Lab-values-and-policies)
-- [Diversity, Equity & Inclusion](https://github.com/dienerlab/dienerlab/wiki/DEI)
-- [Onboarding](https://github.com/dienerlab/dienerlab/wiki/Onboarding)
+- [Lab values & policies](https://github.com/dienerlab/.github/wiki/Lab-values-and-policies)
+- [Diversity, Equity & Inclusion](https://github.com/dienerlab/.github/wiki/DEI)
+- [Onboarding](https://github.com/dienerlab/.github/wiki/Onboarding)
 
 ## :computer: Computing
 
-*coming soon*
+- [Software stack](https://github.com/dienerlab/.github/wiki/software)
+- [MedBioNode](https://github.com/dienerlab/internal/wiki/medbionode) 🔑
+- [LISC](https://github.com/dienerlab/internal/wiki/lisc) 🔑
 
 ### Setup and config
 
-*coming soon*
+- [Standard lab setup on any server](https://github.com/dienerlab/.github/wiki/setup)
+- [Cluster-specific configurations](https://github.com/dienerlab/internal/wiki/configs) 🔑
 
 ## :microscope: Wet Lab
 
-*coming soon*
+- [General Info](https://github.com/dienerlab/.github/wiki/wetlab)
 
 ### Protocols
+
+- [Anaerobic cultivation of poop samples](https://github.com/dienerlab/internal/wiki/aa_cultivation) 🔑
+- [B.Sight](https://github.com/dienerlab/internal/wiki/bsight) 🔑
