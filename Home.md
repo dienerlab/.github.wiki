@@ -4,6 +4,6 @@
 
 Hi :wave:! Here you will find most of the ins and outs regarding the lab. If you are just starting you probably want to look through the `Lab Guide` section, especially the [[Onboarding]] info.
 
-Note that some sections might be private.
+Note that some sections might be private 🔑.
 
 Additionally, some onboarding information can be found on the Lab Discord in the `#welcome` channel.
