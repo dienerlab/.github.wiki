@@ -3,18 +3,18 @@
 ## :scroll: Lab Guide
 - [Lab values & policies](https://github.com/dienerlab/.github/wiki/Lab-values-and-policies)
 - [Diversity, Equity & Inclusion](https://github.com/dienerlab/.github/wiki/DEI)
-- [Onboarding](https://github.com/dienerlab/.github/wiki/Onboarding)
+- [Onboarding](https://github.com/dienerlab/internal/wiki/Onboarding)
 
 ## :computer: Computing
 
 - [Software stack](https://github.com/dienerlab/.github/wiki/software)
-- [MedBioNode](https://github.com/dienerlab/internal//blob/main/medbionode.md) 🔑
-- [LISC](https://github.com/dienerlab/internal/blob/main/lisc.md) 🔑
+- [MedBioNode](https://github.com/dienerlab/internal/wiki/medbionode) 🔑
+- [LISC](https://github.com/dienerlab/internal/wiki/lisc) 🔑
 
 ### Setup and config
 
 - [Standard lab setup on any server](https://github.com/dienerlab/.github/wiki/setup)
-- [Cluster-specific configurations](https://github.com/dienerlab/internal/blob/main/configs.md) 🔑
+- [Cluster-specific configurations](https://github.com/dienerlab/internal/wiki/configs) 🔑
 
 ## :microscope: Wet Lab
 
@@ -22,5 +22,5 @@
 
 ### Protocols
 
-- [Anaerobic cultivation of poop samples](https://github.com/dienerlab/internal//blob/main/aa_cultivation.md) 🔑
-- [B.Sight](https://github.com/dienerlab/internal/blob/main/bsight.md) 🔑
+- [Anaerobic cultivation of poop samples](https://github.com/dienerlab/intrnal/wiki/main/aa_cultivation) 🔑
+- [B.Sight](https://github.com/dienerlab/internal/wiki/bsight) 🔑
