@@ -45,4 +45,4 @@ After that you can activate the environment with:
 conda activate metagenomics
 ```
 
-In that environment you will also find nextflow. If you want to use nextflow follow the internal instructions first.
+In that environment you will also find nextflow. If you want to use nextflow follow the [internal instructions](https://github.com/dienerlab/internal/wiki/configs) first.
