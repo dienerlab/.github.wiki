@@ -14,7 +14,9 @@ For instance, create a new window/tab by pressing `Ctr + a` followed by `c`. You
 
 This session will now survive any disconnect and when you log in to the server again you can use `tmux attach` to re-attach to it and find everything as you left it. If you ever want to start with a clean slate use `tmux kill-session`.
 
-After that, you can also install the following optional tools:
+## Nextflow
+
+The installed `.bashrc` already optimizes some nextflow settings. You will also need a nextflow config. For our lab [please use the lab config](https://github.com/dienerlab/internal/wiki/configs) for the MedBio Node. If you are not in the lab but still want to use the setup the [config from the pipeline repo](https://github.com/dienerlab/pipelines?tab=readme-ov-file#nextflow-configuration) should get you close.
 
 ## Optional tools
 
