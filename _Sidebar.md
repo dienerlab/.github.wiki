@@ -1,9 +1,10 @@
 # Menu 🦠+💻=💕
 
-## :scroll: Lab Guide
+## :scroll: Lab
 - [Lab values & policies](https://github.com/dienerlab/.github/wiki/Lab-values-and-policies)
 - [Diversity, Equity & Inclusion](https://github.com/dienerlab/.github/wiki/DEI)
 - [Onboarding](https://github.com/dienerlab/internal/wiki/Onboarding)
+- [Books](https://github.com/dienerlab/internal/wiki/Books)
 
 ## :computer: Computing
 
