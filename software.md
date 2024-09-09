@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]  
 > You are allowed to use any software stack that you want. The following is a list of what we currently manage
-> where I can give you support or debugging advice. Everybody is always invited to add new options here and 
+> and where I can give you support or debugging advice. Everybody is always invited to add new options here and 
 > provide support.
 
 ## Programming languages
