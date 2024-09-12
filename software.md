@@ -23,6 +23,27 @@ The [lab pipelines](https://github.com/dienerlab/pipelines) are currently writte
 We do have a lab team on https://cloud.seqera.io . If you are using Nextflow pipelines you will be added to the team
 for monitoring.
 
+### Current state of the [lab pipelines](https://github.com/dienerlab/pipelines)
+
+✓⤫ = optimized for SLURM /
+✓✓ = optimized for SLURM and tested on MedBioNode
+
+- **16S amplicon sequencing** ✓✓ 
+- **Metagenomics**
+  - base ✓✓ 
+  - binning ✓✓
+  - replication rates ✓⤫
+  - simulation ✓✓
+- **Metatranscriptomics** 
+  - with MGX ✓⤫
+  - <i>de novo</i> ✓⤫
+- **Isolates/Strains** 
+  - assembly + phylogenetics ✓⤫
+  - replication rates ✓⤫
+- **Genome-scale metabolic models** 
+  - builder ✓✓
+- **MEDI** ✓✓
+
 ### Learning resources
 
 - [Official Nextflow training](https://training.nextflow.io/)
