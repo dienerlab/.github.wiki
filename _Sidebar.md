@@ -18,6 +18,10 @@
 - [Standard lab setup on any server](https://github.com/dienerlab/.github/wiki/setup)
 - [Cluster-specific configurations](https://github.com/dienerlab/internal/wiki/configs) 🔑
 
+### SOPs
+
+- [Metabolic Construction](https://github.com/dienerlab/.github/wiki/SOPs/metabolic_reconstruction)
+
 ## :microscope: Wet Lab
 
 - [General Info](https://github.com/dienerlab/.github/wiki/wetlab)
