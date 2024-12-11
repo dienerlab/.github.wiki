@@ -20,7 +20,7 @@
 
 ### SOPs
 
-- [Metabolic Construction](https://github.com/dienerlab/.github/wiki/SOPs/metabolic_reconstruction)
+- [Metabolic Construction](https://github.com/dienerlab/.github/wiki/metabolic_reconstruction)
 
 ## :microscope: Wet Lab
 
