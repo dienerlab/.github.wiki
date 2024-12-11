@@ -45,7 +45,8 @@ many reactions as possible that had no associated protein in the organism.
 
 ![reconstruction paradigsm](assets/reconstruction.png)
 
->[ !Note] One thing to note is that a reconstruction framework's performance will depend
+> [!NOTE] 
+> One thing to note is that a reconstruction framework's performance will depend
 > on the approach *and* the universal model.
 
 CARVEME is fast and has a very efficient approach *but* the universal model is so
@@ -62,7 +63,8 @@ want to use it locally you will need to install [Apptainer](https://apptainer.or
 the MedBioNode we will use singularity. If you run the commands further down locally,
 just replace `singularity` with `apptainer`.
 
-> [!TIP] A Docker container is a lightweight, portable, and self-sufficient software
+> [!TIP] 
+> A Docker container is a lightweight, portable, and self-sufficient software
 > package that includes everything needed to run an application. Containers ensure
 > consistency across different environments by isolating the application from the host
 > system. For more details, visit the [Docker
@@ -89,7 +91,8 @@ Now you can run gapseq just with:
 gapseq test
 ```
 
-> [!IMPORTANT] By default singularity can only access files in your home directory.
+> [!IMPORTANT] 
+> By default singularity can only access files in your home directory.
 > Access to other locations can be given with the `-B` option.
 
 If you are working on isilon you can use the following for example:
