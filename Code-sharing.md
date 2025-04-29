@@ -7,7 +7,8 @@ We share all code and additional data for all publications from the lab. To make
 - automated documentation builder using [Material for Mkdocs](https://squidfunk.github.io/mkdocs-material/) through Github Actions
 
 > [!NOTE]  
-> This is specific for data-based research projects where you analyzed.
+> This is specific for data-based research projects where you analyzed primary data or secondary data. For new software or pipelines
+> this may have to be adjusted. 
 
 The general steps for any data-based research project are the following:
 
