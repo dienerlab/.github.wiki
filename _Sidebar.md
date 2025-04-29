@@ -26,8 +26,4 @@
 ## :microscope: Wet Lab
 
 - [General Info](https://github.com/dienerlab/.github/wiki/wetlab)
-
-### Protocols
-
-- [Anaerobic cultivation of poop samples](https://github.com/dienerlab/intrnal/wiki/main/aa_cultivation) 🔑
-- [B.Sight](https://github.com/dienerlab/internal/wiki/bsight) 🔑
+- [Electronic Lab Notebook](https://elab.medunigraz.at) 📔
