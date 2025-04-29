@@ -1,4 +1,10 @@
-We share all code and additional data for all publications from the lab. To make this a bit easier, we have a template repository to get you started. 
+We share all code and additional data for all publications from the lab. To make this a bit easier, we have a template repository to get you started. The template contains:
+
+- pre-filled README with general instructions and explanations
+- the open source license from the [lab policies](https://www.dienerlab.com/guide/)
+- a code of conduct
+- customized templates for bug reports and feature requests
+- automated documentation builder using [Material for Mkdocs](https://squidfunk.github.io/mkdocs-material/) through Github Actions
 
 > [!NOTE]  
 > This is specific for data-based research projects where you analyzed.
