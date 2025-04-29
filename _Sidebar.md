@@ -20,6 +20,7 @@
 
 ### SOPs
 
+- [Code Sharing](https://github.com/dienerlab/.github/wiki/code-sharing) 
 - [Metabolic Construction](https://github.com/dienerlab/.github/wiki/metabolic_reconstruction)
 
 ## :microscope: Wet Lab
