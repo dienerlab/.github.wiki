@@ -25,7 +25,7 @@ The installed `.bashrc` already optimizes some nextflow settings. You will also 
 A better resource monitor can be installed by copying and pasting the following into the terminal after logging in.
 
 ```bash
-wget https://github.com/aristocratos/btop/releases/download/v1.3.2/btop-x86_64-linux-musl.tbz -O btop.tbz && \
+wget https://github.com/aristocratos/btop/releases/download/v1.4.6/btop-x86_64-unknown-linux-musl.tbz -O btop.tbz && \
 tar -xf btop.tbz && (cd btop && PREFIX=~/.local make install) && rm -rf btop.tbz btop
 ``` 
 
