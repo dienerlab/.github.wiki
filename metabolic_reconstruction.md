@@ -1,6 +1,6 @@
 # Metabolic reconstruction
 
-Like Copilot says: Metabolic reconstruction is the process of inferring the metabolic
+Metabolic reconstruction is the process of inferring the metabolic
 network of an organism from its genomic data. This involves identifying genes that
 encode metabolic enzymes, predicting the reactions they catalyze, and integrating these
 reactions into a coherent network. The reconstructed network can be used to study the
@@ -118,13 +118,14 @@ From here you can either run gapseq manually or by using our workflow.
 
 ## Bare Metal GAPSEQ
 
-Please also see the [official GAPSEQ documentation]().
+Please also see the [official GAPSEQ documentation](https://gapseq.readthedocs.io/en/latest/index.html). The following commands assume
+a GAPSEQ version **2.0 or higher**. 
 
 The first steps in GAPSEQ essentially match the proteins in your genome or assembly to the GAPSEQ
 universal model. Multiline commands are connected by `\`.
 
 ```bash
-gapseq find -O -p all -K 1 -v 1 -t Bacteria -b 100 [MY_GENOME.fna]
+gapseq find -O -p all -A diamond -K 1 -v 1 -t Bacteria [MY_GENOME.fna]
 ```
 
 This will look for all known reactions in offline mode (`-O`) using one CPU (`-K 1`)
@@ -141,7 +142,7 @@ There should be at least a few hundred reactions that were found otherwise somet
 After that, we do the same thing for all the transporters.
 
 ```bash
-gapseq find-transport -K 1 -v 1 -b 100 [MY_GENOME].fna
+gapseq find-transport -K 1 -v 1 -A diamond [MY_GENOME].fna
 ```
 
 After that we start building the draft model which adds the biomass reaction but may still
@@ -151,11 +152,7 @@ result in a model that can not grow.
 gapseq draft \
     -r [MY_GENOME]-all-Reactions.tbl \
     -t [MY_GENOME]-Transporter.tbl \
-    -p [MY_GENOME]-all-Pathways.tbl
-    -b Bacteria" \
-    -u 100 \
-    -l 50 \
-    -c [MY_GENOME].fna
+    -b auto
 ```
 
 After that we perform gapfilling on a medium. This can be a prespecified [medium provided
@@ -177,9 +174,7 @@ Using either the minimal medium or a prespecified one we can now perform the fin
 gapfilling on the medium (in the `medium.csv` file).
 
 ```bash
-gapseq fill -m [MY_GENOME]-draft.RDS \
-    -n medium.csv -c {id}-rxnWeights.RDS \
-    -b 50 -g [MY_GENOME]-rxnXgenes.RDS -k 0.01
+gapseq fill -m [MY_GENOME]-draft.RDS -n medium.csv -k 0.01
 ```
 
 Here `-k` denotes the target growth rate. This will now produce an XML file that contains your
